@@ -31,6 +31,16 @@ Als Aufgabenbeschreibung für eine Umsetzung:
 > UI-System der App, passe den Aufbau an ihre Aufgabe an und prüfe Lesbarkeit,
 > Tastaturfokus, lange Inhalte und kleine Fenster in der laufenden Anwendung.
 
+## Hermes, ChatGPT und Claude
+
+App-spezifische Vorlagen und Installationshinweise liegen unter `integrations`:
+
+| App | Umsetzung | Anleitung |
+| --- | --- | --- |
+| Hermes | eigener YAML-Skin für Desktop und CLI/TUI | [Hermes](integrations/hermes/README.md) |
+| ChatGPT Desktop | Farbvorlage für die regulären Appearance-Einstellungen; manuell anzuwenden | [ChatGPT](integrations/chatgpt/README.md) |
+| Claude Desktop | gewünschte Palette dokumentiert; eigener Theme-Import bisher nicht bestätigt | [Claude](integrations/claude/README.md) |
+
 ## Auf einem anderen Rechner installieren
 
 1. Mit deinem GitHub-Konto dieses private Repository öffnen.

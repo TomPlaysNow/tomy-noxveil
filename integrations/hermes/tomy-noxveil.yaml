@@ -1,0 +1,73 @@
+# TomyNoxveil for Hermes Desktop, CLI and TUI.
+# Install at ~/.hermes/skins/tomy-noxveil.yaml; activate with hermes skin use tomy-noxveil.
+name: tomy-noxveil
+description: "TomyNoxveil — Nachtblau, helle Schrift und Cyan-Akzente"
+colors:
+  background: "#030409"
+  ui_text: "#dfe6f5"
+  ui_accent: "#4be1ff"
+  ui_border: "#62799a"
+  banner_title: "#dfe6f5"
+  banner_text: "#dfe6f5"
+  banner_accent: "#4be1ff"
+  banner_dim: "#a7b2ca"
+  banner_border: "#62799a"
+  ui_label: "#a7b2ca"
+  ui_ok: "#94c9a1"
+  ui_warn: "#e6b86a"
+  ui_error: "#ef6b64"
+  prompt: "#dfe6f5"
+  input_rule: "#62799a"
+  response_border: "#4be1ff"
+  session_label: "#4be1ff"
+  session_border: "#62799a"
+  status_bar_bg: "#0a0d17"
+  status_bar_text: "#dfe6f5"
+  status_bar_good: "#94c9a1"
+  status_bar_warn: "#e6b86a"
+  status_bar_critical: "#ef6b64"
+  voice_status_bg: "#101526"
+  selection_bg: "#123442"
+  completion_menu_bg: "#101526"
+  completion_menu_current_bg: "#1b2740"
+  completion_menu_meta_bg: "#101526"
+  completion_menu_meta_current_bg: "#1b2740"
+customCSS: |
+  /* TomyNoxveil: scoped to the active Hermes skin. No remote resources. */
+  :root[data-hermes-theme="tomy-noxveil"] {
+    --dt-background: #030409 !important;
+    --dt-foreground: #dfe6f5 !important;
+    --dt-card: #101526 !important;
+    --dt-card-foreground: #dfe6f5 !important;
+    --dt-muted: #101526 !important;
+    --dt-muted-foreground: #a7b2ca !important;
+    --dt-popover: #101526 !important;
+    --dt-popover-foreground: #dfe6f5 !important;
+    --dt-primary: #17bde0 !important;
+    --dt-primary-foreground: #04222c !important;
+    --dt-secondary: #101526 !important;
+    --dt-secondary-foreground: #dfe6f5 !important;
+    --dt-accent: #123442 !important;
+    --dt-accent-foreground: #dfe6f5 !important;
+    --dt-border: #62799a !important;
+    --dt-input: #62799a !important;
+    --dt-ring: #4be1ff !important;
+    --dt-midground: #4be1ff !important;
+    --dt-midground-foreground: #04222c !important;
+    --dt-composer-ring: #4be1ff !important;
+    --dt-sidebar-background: #030409 !important;
+    --dt-sidebar-border: rgba(140,190,255,0.22) !important;
+    --dt-user-bubble: #101526 !important;
+    --dt-user-bubble-border: rgba(140,190,255,0.22) !important;
+    --dt-destructive: #ef6b64 !important;
+    --dt-destructive-foreground: #04222c !important;
+    --dt-primary-solid: #17bde0 !important;
+    --dt-primary-solid-foreground: #04222c !important;
+    --ui-bg-chrome: #030409 !important;
+    --ui-bg-surface: #0a0d17 !important;
+    --ui-bg-elevated: #101526 !important;
+    --ui-text: #dfe6f5 !important;
+    --ui-text-muted: #a7b2ca !important;
+    --ui-success: #94c9a1 !important;
+    color-scheme: dark;
+  }
