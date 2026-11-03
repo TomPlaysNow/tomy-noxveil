@@ -1,11 +1,35 @@
-# TomyNoxveil Theme
+# TomyNoxveil — App-Design und VS-Code-Theme
 
-Ein dunkles Farbthema für Visual Studio Code von TomPlaysNow: nachtblaue Flächen,
-helle Schrift und Cyan für Aktionen, Fokus und aktive Elemente.
+TomyNoxveil ist die gemeinsame Gestaltungsrichtung für Apps von TomPlaysNow:
+nachtblaue Flächen, helle Schrift und Cyan für Aktionen, Fokus und aktive Elemente.
+Dieses Repository enthält eine sprachunabhängige App-Designreferenz und das
+dazu passende Farbthema für Visual Studio Code.
 
-Funktioniert mit VS Code ab Version 1.75 auf Linux, macOS und Windows 11.
+Das VS-Code-Theme funktioniert mit VS Code ab Version 1.75 auf Linux, macOS und Windows 11.
 Das Theme enthält ausschließlich Farbdefinitionen, keine ausführbaren Erweiterungsskripte,
 Fonts, Bilder oder Laufzeitabhängigkeiten.
+
+## Für eigene Apps verwenden
+
+Die **[Designreferenz für Apps](docs/APP-DESIGN.md)** beschreibt die Gestaltung
+unabhängig von Programmiersprache, UI-Framework und Betriebssystem:
+
+- Farbpalette und semantische Rollen für Flächen, Text, Aktionen und Status.
+- Hintergrundlicht, Panels, Typografie, Abstände und Bedienflächen.
+- Hover, Fokus, Auswahl, Lade-, Erfolgs- und Fehlerzustände.
+- Lesbarkeit, Tastaturbedienung und Anpassung an verschiedene Fenstergrößen.
+
+Übertrage die Rollen in das Theme- oder Ressourcensystem deiner App. Die
+Fensteraufteilung richtet sich nach der Aufgabe; Palette und Gestaltungsregeln
+sorgen für die Wiedererkennbarkeit. Die VSIX-Datei wird nur für VS Code benötigt.
+
+Als Aufgabenbeschreibung für eine Umsetzung:
+
+> Gestalte die App nach `docs/APP-DESIGN.md` im TomyNoxveil-Repository:
+> Nachtblau, Cyan-Akzente, dezentes Cyan-/Violettlicht im Hintergrund, dunkle Panels
+> und dunkler Text auf Cyan-Buttons. Übertrage die semantischen Farbrollen auf das
+> UI-System der App, passe den Aufbau an ihre Aufgabe an und prüfe Lesbarkeit,
+> Tastaturfokus, lange Inhalte und kleine Fenster in der laufenden Anwendung.
 
 ## Auf einem anderen Rechner installieren
 
