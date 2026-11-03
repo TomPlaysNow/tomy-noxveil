@@ -1,0 +1,32 @@
+{
+  "name": "tomy-noxveil",
+  "displayName": "TomyNoxveil Theme",
+  "description": "Nachtblaues VS-Code-Farbthema von TomPlaysNow mit heller Schrift und Cyan-Akzenten.",
+  "version": "1.0.0",
+  "publisher": "thoma",
+  "private": true,
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "TomyNoxveil",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tomy-noxveil-color-theme.json"
+      }
+    ]
+  },
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TomPlaysNow/tomy-noxveil.git"
+  },
+  "homepage": "https://github.com/TomPlaysNow/tomy-noxveil#readme",
+  "scripts": {
+    "package": "npx --yes @vscode/vsce@4.1.0 package --no-dependencies --out dist/tomy-noxveil-1.0.0.vsix"
+  }
+}
