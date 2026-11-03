@@ -46,7 +46,7 @@ App-spezifische Vorlagen und Installationshinweise liegen unter `integrations`:
 ## Auf einem anderen Rechner installieren
 
 1. Mit deinem GitHub-Konto dieses private Repository öffnen.
-2. Unter **Releases** die Datei `tomy-noxveil-1.0.0.vsix` herunterladen.
+2. Unter **Releases** die Datei `tomy-noxveil-1.0.1.vsix` herunterladen.
    Alternativ liegt dieselbe Datei im Ordner `dist` (als Originaldatei herunterladen).
 3. In VS Code die Erweiterungsansicht öffnen, auf **… → Install from VSIX…** klicken
    und die heruntergeladene Datei auswählen.
@@ -55,7 +55,7 @@ App-spezifische Vorlagen und Installationshinweise liegen unter `integrations`:
 Alternativ im Terminal, wenn `code` im Suchpfad verfügbar ist:
 
 ```sh
-code --install-extension tomy-noxveil-1.0.0.vsix
+code --install-extension tomy-noxveil-1.0.1.vsix
 ```
 
 Die Befehlspalette öffnest du unter Windows/Linux mit `Strg+Umschalt+P`,
@@ -66,7 +66,7 @@ unter macOS mit `Cmd+Umschalt+P`.
 ```sh
 git clone https://github.com/TomPlaysNow/tomy-noxveil.git
 cd tomy-noxveil
-code --install-extension dist/tomy-noxveil-1.0.0.vsix
+code --install-extension dist/tomy-noxveil-1.0.1.vsix
 ```
 
 Zum Aktualisieren im geklonten Ordner `git pull` ausführen und die neue VSIX-Datei
