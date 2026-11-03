@@ -1,0 +1,77 @@
+/* ==UserStyle==
+@name           TomyNoxveil for Claude
+@namespace      tomplaysnow/tomy-noxveil
+@version        1.0.0
+@description    Nachtblaue Flächen, helle Schrift und Cyan-Akzente für claude.ai.
+@author         TomPlaysNow
+@license        UNLICENSED
+==/UserStyle== */
+
+/* Optional browser style. Select Dark in Claude before enabling.
+   No JavaScript, remote fonts, image loads or layout changes.
+   Color-variable names checked against local Claude Desktop 4.4212.0 CSS;
+   current claude.ai browser rendering still needs visual verification. */
+@-moz-document domain("claude.ai") {
+  :root,
+  .darkTheme,
+  .dark,
+  [data-theme="dark"],
+  [data-mode="dark"] {
+    --bg-000: 226.364 40.741% 10.588% !important; /* #101526 */
+    --bg-100: 226.154 39.394% 6.471% !important; /* #0a0d17 */
+    --bg-200: 230 50% 2.353% !important; /* #030409 */
+    --bg-300: 230 50% 2.353% !important; /* #030409 */
+    --bg-400: 230 50% 2.353% !important; /* #030409 */
+    --bg-500: 230 50% 2.353% !important; /* #030409 */
+    --text-000: 220.909 52.381% 91.765% !important; /* #dfe6f5 */
+    --text-100: 220.909 52.381% 91.765% !important; /* #dfe6f5 */
+    --text-200: 221.143 24.823% 72.353% !important; /* #a7b2ca */
+    --text-300: 221.143 24.823% 72.353% !important; /* #a7b2ca */
+    --text-400: 221.143 24.823% 72.353% !important; /* #a7b2ca */
+    --text-500: 221.143 24.823% 72.353% !important; /* #a7b2ca */
+    --border-100: 215.357 22.222% 49.412% !important; /* #62799a */
+    --border-200: 215.357 22.222% 49.412% !important; /* #62799a */
+    --border-300: 215.357 22.222% 49.412% !important; /* #62799a */
+    --border-400: 215.357 22.222% 49.412% !important; /* #62799a */
+    --accent-brand: 190 100% 64.706% !important; /* #4be1ff */
+    --brand-000: 190 100% 64.706% !important; /* #4be1ff */
+    --brand-100: 190.448 81.377% 48.431% !important; /* #17bde0 */
+    --brand-200: 190.939 85.782% 41.373% !important; /* #0fa3c4 */
+    --brand-900: 197.5 57.143% 16.471% !important; /* #123442 */
+    --accent-000: 190 100% 64.706% !important; /* #4be1ff */
+    --accent-100: 190.448 81.377% 48.431% !important; /* #17bde0 */
+    --accent-200: 190.939 85.782% 41.373% !important; /* #0fa3c4 */
+    --accent-900: 197.5 57.143% 16.471% !important; /* #123442 */
+    --accent-pro-000: 190 100% 64.706% !important; /* #4be1ff */
+    --accent-pro-100: 190.448 81.377% 48.431% !important; /* #17bde0 */
+    --accent-pro-200: 190.939 85.782% 41.373% !important; /* #0fa3c4 */
+    --accent-pro-900: 197.5 57.143% 16.471% !important; /* #123442 */
+    --oncolor-100: 195 83.333% 9.412% !important; /* #04222c */
+    --oncolor-200: 195 83.333% 9.412% !important; /* #04222c */
+    --oncolor-300: 195 83.333% 9.412% !important; /* #04222c */
+    --danger-000: 11.461 77.391% 77.451% !important; /* #f2aa99 */
+    --danger-100: 3.022 81.287% 66.471% !important; /* #ef6b64 */
+    --danger-200: 3.022 81.287% 66.471% !important; /* #ef6b64 */
+    --danger-900: 5 25.532% 18.431% !important; /* #3b2523 */
+    --success-000: 134.717 32.919% 68.431% !important; /* #94c9a1 */
+    --success-100: 134.717 32.919% 68.431% !important; /* #94c9a1 */
+    --success-200: 134.717 32.919% 68.431% !important; /* #94c9a1 */
+    --success-900: 145 27.273% 17.255% !important; /* #20382a */
+    --claude-foreground-color: #dfe6f5 !important;
+    --claude-background-color: #030409 !important;
+    --claude-text-500: #a7b2ca !important;
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: #030409 !important;
+    color: #dfe6f5 !important;
+  }
+
+  /* Focus is separate from selection and never removes native focus indicators. */
+  :where(button, a, input, textarea, select, [role="button"]):focus-visible {
+    outline: 2px solid #4be1ff !important;
+    outline-offset: 3px !important;
+  }
+}

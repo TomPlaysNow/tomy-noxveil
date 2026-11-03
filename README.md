@@ -33,13 +33,15 @@ Als Aufgabenbeschreibung für eine Umsetzung:
 
 ## Hermes, ChatGPT und Claude
 
+[Alle drei App-Varianten als ZIP herunterladen](https://github.com/TomPlaysNow/tomy-noxveil/releases/tag/app-themes-v1.0.0).
+
 App-spezifische Vorlagen und Installationshinweise liegen unter `integrations`:
 
 | App | Umsetzung | Anleitung |
 | --- | --- | --- |
 | Hermes | eigener YAML-Skin für Desktop und CLI/TUI | [Hermes](integrations/hermes/README.md) |
-| ChatGPT Desktop | Farbvorlage für die regulären Appearance-Einstellungen; manuell anzuwenden | [ChatGPT](integrations/chatgpt/README.md) |
-| Claude Desktop | gewünschte Palette dokumentiert; eigener Theme-Import bisher nicht bestätigt | [Claude](integrations/claude/README.md) |
+| ChatGPT Desktop | Importtext aus deinem Theme-Export für die Appearance-Einstellungen | [ChatGPT](integrations/chatgpt/README.md) |
+| Claude im Browser | optionaler UserCSS-Stil für claude.ai; noch nicht visuell geprüft | [Claude](integrations/claude/README.md) |
 
 ## Auf einem anderen Rechner installieren
 

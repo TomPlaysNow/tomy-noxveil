@@ -1,40 +1,49 @@
 # TomyNoxveil für die ChatGPT-Desktop-App
 
-Diese Vorlage ist für die auf diesem Mac installierte Desktop-App mit der
-Bundle-ID `com.openai.codex` gedacht (Version 26.1027.51404). Andere ChatGPT-Apps
-oder die Weboberfläche können andere Darstellungsoptionen haben.
+Für die auf diesem Mac installierte Desktop-App mit Bundle-ID `com.openai.codex`
+(Version 26.1027.51404). Das Theme wurde aus dem vom Nutzer bereitgestellten
+**Copy theme**-Export erstellt und verwendet dessen Struktur.
 
-## Über die regulären Einstellungen anwenden
+## Importieren
 
-1. **Settings → Appearance** öffnen, auf macOS normalerweise mit `Cmd+,`.
-2. Den Grundmodus **Dark** auswählen.
-3. Im Bereich **Dark theme** die folgenden Werte setzen:
+1. [tomy-noxveil.import.txt](tomy-noxveil.import.txt) öffnen und den gesamten
+   Text einschließlich `codex-theme-v1:` kopieren.
+2. In ChatGPT **Settings → Appearance → Dark theme → Import** öffnen.
+3. Den Text einfügen, die Vorschau prüfen und den Import bestätigen.
+4. Als Grundmodus **Dark** wählen.
 
-| Einstellung | Wert |
+Die Datei [tomy-noxveil.theme.json](tomy-noxveil.theme.json) enthält dieselben
+Daten als lesbares JSON. Für das Importfeld den Text aus der `.import.txt`
+verwenden, einschließlich Präfix.
+
+## Übernommene Werte
+
+| Rolle | Wert |
 | --- | --- |
 | Accent | `#4be1ff` |
-| Background | `#030409` |
-| Foreground | `#dfe6f5` |
-| UI font | Systemschrift beibehalten |
-| Code font | vorhandene Monospace-Schrift beibehalten |
-| Translucent sidebar | aus für die beständigste Farbwiedergabe |
-| Contrast | zunächst 60, anschließend die Vorschau auf Lesbarkeit prüfen |
+| Background / surface | `#030409` |
+| Foreground / ink | `#dfe6f5` |
+| Diff added | `#4ade9a` |
+| Diff removed | `#ef6b64` |
+| Skill | `#4be1ff` |
+| Contrast | 73, aus deinem Export beibehalten |
+| UI-/Code-Schrift | unverändert (`null`: App-Standard) |
+| Code theme | `codex`, unverändert |
+| Opaque windows | an, für beständigere Farbwiedergabe |
 
 Der Kontrastregler ist ein App-Parameter und kein gemessenes Kontrastverhältnis.
-Die App leitet weitere Flächen und Bedienelementfarben selbst ab. Deshalb ist
-hier eine Annäherung an TomyNoxveil möglich, keine Zuordnung jeder einzelnen
-Farbrolle wie im eigenen App-Code.
+Die App leitet weitere Flächen und Bedienelementfarben selbst ab. Syntaxfarben
+bleiben beim integrierten Code-Theme; das ist keine vollständige Übernahme des
+VS-Code-Syntax-Themes.
 
-Nach dem Anwenden über **Copy theme** exportieren. Diesen Export kannst du auf
-einem anderen Rechner im Bereich **Dark theme → Import** wieder einfügen.
-Ein Importstring wurde hier nicht erfunden: Das tatsächliche Exportformat soll
-von der installierten App erzeugt und dort geprüft werden.
+## Prüfung und Rückweg
 
-## Status und Rückweg
+Import-Präfix, JSON, Schlüsselstruktur und Datentypen wurden gegen den vom Nutzer
+bereitgestellten Export geprüft. Der tatsächliche Import und seine Darstellung
+in ChatGPT sind noch nicht bestätigt: Die Computersteuerung blockiert den Zugriff
+auf ChatGPT ausdrücklich. App-Dateien oder Einstellungen wurden nicht verändert.
 
-Vorlage erstellt; in der App noch nicht angewendet oder visuell geprüft.
-Die Computersteuerung hat den Zugriff auf ChatGPT ausdrücklich blockiert.
-Es wurden deshalb keine App-Einstellungen oder App-Dateien geändert.
-Zum Zurücksetzen in Appearance das zuvor verwendete Theme auswählen.
+Zum Zurücksetzen den zuvor kopierten Export wieder importieren oder das vorherige
+Theme in Appearance auswählen.
 
 Quelle: [Offizielle ChatGPT-Desktop-Einstellungen](https://learn.chatgpt.com/docs/app/settings#appearance).

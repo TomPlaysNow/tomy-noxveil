@@ -1,0 +1,20 @@
+{
+  "codeThemeId": "codex",
+  "theme": {
+    "accent": "#4be1ff",
+    "contrast": 73,
+    "fonts": {
+      "code": null,
+      "ui": null
+    },
+    "ink": "#dfe6f5",
+    "opaqueWindows": true,
+    "semanticColors": {
+      "diffAdded": "#4ade9a",
+      "diffRemoved": "#ef6b64",
+      "skill": "#4be1ff"
+    },
+    "surface": "#030409"
+  },
+  "variant": "dark"
+}
