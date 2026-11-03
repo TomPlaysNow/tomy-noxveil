@@ -41,7 +41,7 @@ App-spezifische Vorlagen und Installationshinweise liegen unter `integrations`:
 | --- | --- | --- |
 | Hermes | eigener YAML-Skin für Desktop und CLI/TUI | [Hermes](integrations/hermes/README.md) |
 | ChatGPT Desktop | Importtext aus deinem Theme-Export für die Appearance-Einstellungen | [ChatGPT](integrations/chatgpt/README.md) |
-| Claude im Browser | optionaler UserCSS-Stil für claude.ai; noch nicht visuell geprüft | [Claude](integrations/claude/README.md) |
+| Claude im Browser | optionaler UserCSS-Stil für claude.ai, auch als eigenes App-Fenster; noch nicht visuell geprüft | [Claude](integrations/claude/README.md) |
 
 ## Auf einem anderen Rechner installieren
 

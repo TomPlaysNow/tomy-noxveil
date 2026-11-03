@@ -64,4 +64,32 @@ Die gewünschte Palette für eine spätere unterstützte Umsetzung:
 Der oben bereitgestellte Browser-Stil ist die gewählte Alternative. Ein bereits
 installiertes Claude-Desktop-Theme wird damit nicht behauptet.
 
+Nachprüfung am 3. November 2026 (nur lesend, nichts verändert): Die App speichert
+in `~/Library/Application Support/Claude/config.json` lediglich `userThemeMode`
+(`system`, `light` oder `dark`). Die dort ebenfalls abgelegten `bootPlaceholderColors`
+färben nur den Ladebildschirm und werden von der App selbst überschrieben. Die App
+ist signiert, prüft beim Start die Integrität ihres App-Archivs (Electron-Fuse
+`EnableEmbeddedAsarIntegrityValidation`) und lädt nur dieses Archiv. Eigenes CSS
+ließe sich nur durch Verändern der App einschleusen; das bricht die Signatur, wird
+bei jedem Update überschrieben und wird hier bewusst nicht umgesetzt.
+
+## Claude als eigenes App-Fenster mit TomyNoxveil
+
+Wer Claude wie eine Desktop-App, aber in TomyNoxveil-Farben nutzen möchte, kann
+claude.ai aus einem Chromium-Browser als eigenes Fenster installieren:
+
+1. Den Browser-Stil wie oben in Stylus einrichten und claude.ai im Dark-Modus öffnen.
+2. In Chrome im Menü **⋮ → Streamen, speichern und teilen → Seite als App
+   installieren…** wählen (in Brave und Edge heißt der Eintrag ähnlich) und
+   bestätigen. Claude erscheint danach mit eigenem Fenster und Dock-Symbol bzw.
+   im Startmenü.
+3. Das App-Fenster nutzt dasselbe Browserprofil; Anmeldung und Stylus-Stil gelten
+   dort ebenfalls. Nach dem ersten Start Seitenleiste, Eingabefeld, Menüs und
+   Tastaturfokus prüfen.
+
+Funktionen, die nur die native Desktop-App bietet (zum Beispiel lokale
+MCP-Erweiterungen, Claude Code oder Cowork), stehen in diesem Fenster nicht zur
+Verfügung. Zum Entfernen das App-Fenster über sein Menü deinstallieren; der
+Stylus-Stil bleibt davon unberührt.
+
 Quelle: [Claude: Appearance settings](https://support.claude.com/en/articles/8887527-customizing-your-appearance-settings).
